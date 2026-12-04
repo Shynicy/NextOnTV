@@ -1,7 +1,7 @@
 {
   "ok": true,
   "start_date": "2026-12-04",
-  "fetched_at": "04/12/2026 11:59 (Ora Italiana)",
+  "fetched_at": "04/12/2026 12:26 (Ora Italiana)",
   "days": [
     "2026-12-04",
     "2026-12-05",
@@ -13,8 +13,8 @@
   ],
   "channels_count": 72,
   "total_epg_events": 13074,
-  "movies_count": 1464,
-  "series_count": 5899,
+  "movies_count": 1463,
+  "series_count": 5900,
   "library_count": 506,
   "library_synced_from_cloud": false,
   "generator": "NextOnTV GitHub Actions Bot"
