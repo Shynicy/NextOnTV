@@ -2309,7 +2309,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T16:00:11.411Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.49d4353a-8114-494c-9959-2c546c33fb37"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD248482_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794326416478,
@@ -2331,7 +2344,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T16:00:11.410Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b09d20bb-387b-45e1-a39a-68a158506edc"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD46918_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794326414901,
@@ -2353,7 +2379,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T16:00:11.409Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.361dda27-285b-46bb-9d34-5a5d70ef9d67"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD46947_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794326420822,
@@ -2375,7 +2414,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T16:00:11.408Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3b013325-c177-469f-b424-0d40d825ce17"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD248294_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794326419471,
@@ -2419,7 +2471,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T15:43:53.495Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1eadc355-e9c0-4c44-bdd5-78783c0fc004"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD248321_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794311942688,
@@ -2529,7 +2594,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:58:18.850Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/giu-per-il-tubo/R_605137_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      }
+    ]
   },
   {
     "id": 1794311884019,
@@ -2551,7 +2629,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:58:04.019Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "disney",
+        "name": "Disney+",
+        "monetization": "FLATRATE",
+        "url": "https://www.disneyplus.com/browse/entity-c29f81d8-8c51-4fe7-bb0c-13f099ad3e90"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD91581_92900010?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794311862004,
@@ -2661,7 +2752,26 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:56:22.137Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.20a9f6bd-c02b-2730-0262-f6d548d689d7"
+      },
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/ghostbusters-acchiappafantasmi/R_575982_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      }
+    ]
   },
   {
     "id": 1794311758518,
@@ -2705,7 +2815,32 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:55:55.725Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e3127a26-c4a9-4dd0-9491-afdae2effd54"
+      },
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/il-gladiatore/R_564435_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD268336_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794311730890,
@@ -2793,7 +2928,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:54:37.967Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "disney",
+        "name": "Disney+",
+        "monetization": "FLATRATE",
+        "url": "https://www.disneyplus.com/browse/entity-3135b0cb-a002-438d-a9fd-60d86284c93f"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD221530_92900010?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794311675321,
@@ -2815,7 +2963,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:54:35.321Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "disney",
+        "name": "Disney+",
+        "monetization": "FLATRATE",
+        "url": "https://www.disneyplus.com/browse/entity-154b2e5c-fbe7-49b7-b6be-fd0e6c75651f"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD91833_92900010?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794311672009,
@@ -2859,7 +3020,14 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:53:57.263Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "disney",
+        "name": "Disney+",
+        "monetization": "FLATRATE",
+        "url": "https://www.disneyplus.com/browse/entity-0cde80b0-5085-447b-b65e-c81a713a90f0"
+      }
+    ]
   },
   {
     "id": 1794311621285,
@@ -2903,7 +3071,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:53:38.072Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "hbo",
+        "name": "HBO / Max",
+        "monetization": "FLATRATE",
+        "url": "https://www.hbomax.com/it/en/movie/0c4aa45c-7033-4700-afa6-818b624fc88a"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD209707_92900018?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794311614284,
@@ -3035,7 +3216,38 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:52:48.118Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.90a9f697-c89f-5246-cd34-886803553c6f"
+      },
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/io-sono-leggenda/R_203769_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      },
+      {
+        "id": "hbo",
+        "name": "HBO / Max",
+        "monetization": "FLATRATE",
+        "url": "https://www.hbomax.com/it/en/movie/489fcfaa-d5f3-4edf-8034-1549790a5b55"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD242108_92900018?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794311558377,
@@ -3057,7 +3269,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:52:38.377Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/rango/R_609271_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      }
+    ]
   },
   {
     "id": 1794311549477,
@@ -3079,7 +3304,14 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:52:29.477Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD184549_92900017?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794311523510,
@@ -3277,7 +3509,26 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:50:19.891Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/70267728"
+      },
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bab0a846-c36d-fec5-f179-e77f28b83c69"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD75452_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794311404632,
@@ -3665,7 +3916,38 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:42:53.112Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dea9f6b7-e0a0-38c9-7467-d6079c6fb4f0"
+      },
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/matrix/R_185930_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      },
+      {
+        "id": "hbo",
+        "name": "HBO / Max",
+        "monetization": "FLATRATE",
+        "url": "https://www.hbomax.com/it/en/movie/012cacbd-5893-4379-b7a6-d3737c61d4b5"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/9050312592_92900001?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794310949789,
@@ -3709,7 +3991,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:41:58.367Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.60752121-e3b3-41cd-ba16-01417810c864"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD269716_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794310901566,
@@ -3907,7 +4202,32 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:39:08.024Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/80108325"
+      },
+      {
+        "id": "disney",
+        "name": "Disney+",
+        "monetization": "FLATRATE",
+        "url": "https://www.disneyplus.com/browse/entity-32f31417-1414-4330-b439-8fa5df6bb140"
+      },
+      {
+        "id": "hbo",
+        "name": "HBO / Max",
+        "monetization": "FLATRATE",
+        "url": "https://www.hbomax.com/it/en/movie/3f44e656-0371-4bc1-989e-716b32fccdd3"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD215903_92900018?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794310729957,
@@ -3929,7 +4249,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:38:49.957Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "paramount",
+        "name": "Paramount+",
+        "monetization": "FLATRATE",
+        "url": "https://www.paramountplus.com/movies/beverly-hills-cop-iii/HRf_oTFy5I4lxkLHIq0h4lL4VcyOIt1l?searchReferral="
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD184479_92900017?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794310726981,
@@ -4017,7 +4350,26 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:38:08.778Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.14afbf5b-a56a-1a5a-f072-17f8b0c9dbed"
+      },
+      {
+        "id": "hbo",
+        "name": "HBO / Max",
+        "monetization": "FLATRATE",
+        "url": "https://www.hbomax.com/it/en/movie/12844ce6-a018-4c1e-9f71-873b08437db4"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD5221_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794310686124,
@@ -4061,7 +4413,14 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:37:50.130Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/70130675"
+      }
+    ]
   },
   {
     "id": 1794310648340,
@@ -4193,7 +4552,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:37:10.555Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "hbo",
+        "name": "HBO / Max",
+        "monetization": "FLATRATE",
+        "url": "https://www.hbomax.com/it/en/movie/a76ce9a5-0434-4cd9-bacf-5b866c026720"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD237017_92900018?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794310627909,
@@ -4259,7 +4631,26 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:36:33.073Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/70305932"
+      },
+      {
+        "id": "disney",
+        "name": "Disney+",
+        "monetization": "FLATRATE",
+        "url": "https://www.disneyplus.com/browse/entity-eefd84d7-01a2-419e-941c-631efaad118a"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD145093_92900010?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794310587804,
@@ -4303,7 +4694,32 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:36:25.406Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/70045865"
+      },
+      {
+        "id": "disney",
+        "name": "Disney+",
+        "monetization": "FLATRATE",
+        "url": "https://www.disneyplus.com/browse/entity-29c89abf-b956-4893-add2-804ce0dbe5d7"
+      },
+      {
+        "id": "apple",
+        "name": "Apple TV+",
+        "monetization": "FLATRATE",
+        "url": "https://tv.apple.com/it/movie/una-notte-al-museo/umc.cmc.6af6q8820kxoqlv5uvia21a5b?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD145097_92900010?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794310574406,
@@ -4347,7 +4763,26 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:36:02.336Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "disney",
+        "name": "Disney+",
+        "monetization": "FLATRATE",
+        "url": "https://www.disneyplus.com/browse/entity-d81ea600-6c5d-402a-a0d3-5c878be84c53"
+      },
+      {
+        "id": "paramount",
+        "name": "Paramount+",
+        "monetization": "FLATRATE",
+        "url": "https://www.paramountplus.com/movies/meet-the-fockers/9nzk41ZGfH8yzgHh1EpkPE_oYZ28LnJN?searchReferral="
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD255386_92900010?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794310540060,
@@ -4391,7 +4826,32 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:35:29.958Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/70021650"
+      },
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e8bba804-9b1f-a594-3837-efc72a2d3f6b"
+      },
+      {
+        "id": "hbo",
+        "name": "HBO / Max",
+        "monetization": "FLATRATE",
+        "url": "https://www.hbomax.com/it/en/movie/43423d2c-ce27-4727-9008-9e555bfaf6d5"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD226616_92900018?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794310515668,
@@ -4457,7 +4917,32 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:34:53.641Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "disney",
+        "name": "Disney+",
+        "monetization": "FLATRATE",
+        "url": "https://www.disneyplus.com/browse/entity-78acab8f-d1c4-40ea-a448-2c64cf555189"
+      },
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/cattivissimo-me-3/R_200709_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD271941_92900010?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794310489179,
@@ -4479,7 +4964,32 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:34:49.179Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "disney",
+        "name": "Disney+",
+        "monetization": "FLATRATE",
+        "url": "https://www.disneyplus.com/browse/entity-545aa5f8-fdfb-482b-ba8d-1682f22cbc46"
+      },
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/cattivissimo-me-2/R_200710_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD252411_92900010?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794310486817,
@@ -4809,7 +5319,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:31:26.057Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/il-principe-cerca-moglie/R_609385_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      }
+    ]
   },
   {
     "id": 1794310258227,
@@ -4853,7 +5376,14 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:30:47.348Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/70202145"
+      }
+    ]
   },
   {
     "id": 1794310219187,
@@ -4963,7 +5493,32 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:29:09.687Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/70056440"
+      },
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/300/R_203772_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      },
+      {
+        "id": "hbo",
+        "name": "HBO / Max",
+        "monetization": "FLATRATE",
+        "url": "https://www.hbomax.com/it/en/movie/eb902b23-d110-4c32-913c-a211f4e1d362"
+      }
+    ]
   },
   {
     "id": 1794310140094,
@@ -5051,7 +5606,32 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:28:26.264Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/grease-brillantina/R_609434_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      },
+      {
+        "id": "paramount",
+        "name": "Paramount+",
+        "monetization": "FLATRATE",
+        "url": "https://www.paramountplus.com/movies/grease/ms4__z7eLQpuLEx10vUhWnTzvjR2nhiS?searchReferral="
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD184810_92900017?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794310092852,
@@ -5073,7 +5653,14 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:28:12.852Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "disney",
+        "name": "Disney+",
+        "monetization": "FLATRATE",
+        "url": "https://www.disneyplus.com/browse/entity-34bc6b99-813f-4d5d-bbe7-f3099b45879b"
+      }
+    ]
   },
   {
     "id": 1794310086191,
@@ -5095,7 +5682,32 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:28:06.191Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "disney",
+        "name": "Disney+",
+        "monetization": "FLATRATE",
+        "url": "https://www.disneyplus.com/browse/entity-35ee3632-230a-4e4b-8520-46063f9282a3"
+      },
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/il-diavolo-veste-prada/R_635523_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD90328_92900010?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794310068264,
@@ -5117,7 +5729,26 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:27:48.264Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/1192333"
+      },
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/la-vita-e-bella/R_593325_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      }
+    ]
   },
   {
     "id": 1794310050617,
@@ -5205,7 +5836,32 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:26:27.450Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/20559714"
+      },
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0b6f83ef-896f-4583-be1e-e15d8e4a894b"
+      },
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/la-mummia/R_550677_HD"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD256280_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794309977091,
@@ -5557,7 +6213,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:22:53.439Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "disney",
+        "name": "Disney+",
+        "monetization": "FLATRATE",
+        "url": "https://www.disneyplus.com/browse/entity-2372c2e8-0112-46b5-bf3d-200e30d9840b"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD90297_92900010?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794309758479,
@@ -5711,7 +6380,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:21:34.307Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.22a9f70c-7867-44b8-931a-b3615268efae"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD215906_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794309681206,
@@ -5821,7 +6503,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:20:21.371Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dcb240b7-234e-0587-abd2-06a5b34d42e1"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD237973_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794309604013,
@@ -5887,7 +6582,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:19:53.427Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2bbef2f9-c4c4-472c-944c-a0ac276fe117"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD248333_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794309583247,
@@ -5997,7 +6705,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:18:45.579Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7c573752-29f1-47e2-bb71-afd978b23dbc"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD213410_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794309517446,
@@ -6019,7 +6740,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:18:37.446Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0ea9f534-b5ac-29af-c294-2945de2a7393"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD70849_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794309494565,
@@ -6041,7 +6775,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:18:14.565Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fc0b0a14-aea3-4fec-9af6-42c003363db5"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD248514_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794309362238,
@@ -6107,7 +6854,32 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:15:41.925Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/salvate-il-soldato-ryan/R_622305_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      },
+      {
+        "id": "paramount",
+        "name": "Paramount+",
+        "monetization": "FLATRATE",
+        "url": "https://www.paramountplus.com/movies/saving-private-ryan/cA6RHYSln7H018wfcs_dtX0iOKatacNr?searchReferral="
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD184700_92900017?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794309332458,
@@ -6195,7 +6967,38 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:14:01.903Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/80157091"
+      },
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/wonder-woman/R_192128_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      },
+      {
+        "id": "hbo",
+        "name": "HBO / Max",
+        "monetization": "FLATRATE",
+        "url": "https://www.hbomax.com/it/en/movie/a618358a-a71d-44a2-8294-24da8fae8591"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD171794_92900018?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794309224555,
@@ -6217,7 +7020,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:13:44.555Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/king-arthur-il-potere-della-spada/R_204974_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      }
+    ]
   },
   {
     "id": 1794309206658,
@@ -6239,7 +7055,32 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:13:26.658Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a4a9f737-5bd3-f8ad-aff8-42b4cca8c96c"
+      },
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/il-codice-da-vinci/R_635539_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD93701_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794309195831,
@@ -6305,7 +7146,32 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:13:02.287Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/top-gun/R_629262_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      },
+      {
+        "id": "paramount",
+        "name": "Paramount+",
+        "monetization": "FLATRATE",
+        "url": "https://www.paramountplus.com/movies/top-gun/0roVPvRM_8J7Gs9eyqXovs2WN6ZX23C8?searchReferral="
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD184312_92900017?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794308521453,
@@ -6371,7 +7237,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T11:01:40.939Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "disney",
+        "name": "Disney+",
+        "monetization": "FLATRATE",
+        "url": "https://www.disneyplus.com/browse/entity-64a57a99-3834-4891-8bf5-b104f1e65d48"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD89343_92900010?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794308490239,
@@ -6569,7 +7448,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:54:49.890Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5eb8bfe5-cb36-5ccd-07a0-32e9b7254845"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD5395_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794308085658,
@@ -6591,7 +7483,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:54:45.658Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ccb9fece-8f3a-4715-bae9-1d719c43cb95"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD43766_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794308083867,
@@ -6635,7 +7540,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:54:30.916Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "paramount",
+        "name": "Paramount+",
+        "monetization": "FLATRATE",
+        "url": "https://www.paramountplus.com/movies/forrest-gump/ms2eMPRyXDpOLCITPSn8wW_7ZdQ6g9dV?searchReferral="
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD184808_92900017?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794308060505,
@@ -6679,7 +7597,26 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:54:08.102Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/70021641"
+      },
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.62a9f7bf-afbc-a589-0a7b-fee5fefe2ca2"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD157271_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794308038216,
@@ -6723,7 +7660,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:53:47.449Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "hbo",
+        "name": "HBO / Max",
+        "monetization": "FLATRATE",
+        "url": "https://www.hbomax.com/it/en/movie/7c36f89c-c82f-49ed-a9f0-424af15ab458"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD260822_92900018?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794308007912,
@@ -6855,7 +7805,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:48:03.192Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cab70c90-fb6e-6548-93c0-11620cbd406d"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD59033_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794307665009,
@@ -6899,7 +7862,14 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:47:28.321Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/9060020171_92900001?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794307646402,
@@ -6921,7 +7891,32 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:47:26.402Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/attacco-al-potere-2/R_628950_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      },
+      {
+        "id": "hbo",
+        "name": "HBO / Max",
+        "monetization": "FLATRATE",
+        "url": "https://www.hbomax.com/it/en/movie/6e46879f-ada3-4eb6-86a9-06fad8069a76"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD251174_92900018?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794307644627,
@@ -6943,7 +7938,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:47:24.627Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ceba8f09-a53a-d785-2b19-945db29bbf43"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD66121_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794307610179,
@@ -7031,7 +8039,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:46:34.543Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4a560bbd-84e3-410f-8d7b-de4617258f4d"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD254552_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794307592158,
@@ -7141,7 +8162,38 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:45:34.625Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/81003432"
+      },
+      {
+        "id": "disney",
+        "name": "Disney+",
+        "monetization": "FLATRATE",
+        "url": "https://www.disneyplus.com/browse/entity-561c4d2d-3dfc-4f19-b151-5b481e531f40"
+      },
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/che-bella-giornata/R_593312_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD215905_92900018?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794307519872,
@@ -7163,7 +8215,44 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:45:19.872Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/81002893"
+      },
+      {
+        "id": "disney",
+        "name": "Disney+",
+        "monetization": "FLATRATE",
+        "url": "https://www.disneyplus.com/browse/entity-4cb554ce-21af-44c7-8432-cc90c87fffa2"
+      },
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/quo-vado/R_588029_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      },
+      {
+        "id": "hbo",
+        "name": "HBO / Max",
+        "monetization": "FLATRATE",
+        "url": "https://www.hbomax.com/it/en/movie/8f7ec108-83c0-4bef-bd81-b3a9bf0e4743"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD215626_92900018?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794307445985,
@@ -7229,7 +8318,26 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:42:12.113Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bca9f7a2-28a5-0078-5aa9-a7e7e3286e37"
+      },
+      {
+        "id": "hbo",
+        "name": "HBO / Max",
+        "monetization": "FLATRATE",
+        "url": "https://www.hbomax.com/it/en/movie/90016aaa-2f1d-40d8-b214-2de30bccc99a"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD240601_92900018?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794307311338,
@@ -7251,7 +8359,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:41:51.338Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "disney",
+        "name": "Disney+",
+        "monetization": "FLATRATE",
+        "url": "https://www.disneyplus.com/browse/entity-56997d10-279a-4555-ade8-cf21c1393546"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD90747_92900010?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794307309626,
@@ -7295,7 +8416,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:41:44.659Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "disney",
+        "name": "Disney+",
+        "monetization": "FLATRATE",
+        "url": "https://www.disneyplus.com/browse/entity-ecc17067-b659-4759-b4b3-439bd96c9279"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD91883_92900010?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794307246205,
@@ -7317,7 +8451,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:40:46.205Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "paramount",
+        "name": "Paramount+",
+        "monetization": "FLATRATE",
+        "url": "https://www.paramountplus.com/movies/four-brothers/2Y_3goNi6__Av20PZgn3JqdAL1O6opEF?searchReferral="
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD184329_92900017?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794307232986,
@@ -7493,7 +8640,32 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:39:12.903Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.10b898c0-adce-ca4b-50c7-51e1d9d0732a"
+      },
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/john-wick/R_184237_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/9050529565_92900001?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794307139449,
@@ -7669,7 +8841,38 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:37:19.459Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/80081793"
+      },
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/batman-v-superman-dawn-of-justice/R_176181_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      },
+      {
+        "id": "hbo",
+        "name": "HBO / Max",
+        "monetization": "FLATRATE",
+        "url": "https://www.hbomax.com/it/en/movie/f672e34c-6103-4a1c-a925-e131b6b70761"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/9050572379_92900001?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794306996676,
@@ -7779,7 +8982,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:36:06.740Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2e39afd9-6c98-4b63-acb5-89acdff252ac"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD223637_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794306954067,
@@ -7867,7 +9083,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:35:16.018Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/il-miglio-verde/R_587622_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      }
+    ]
   },
   {
     "id": 1794306900083,
@@ -7911,7 +9140,32 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:34:58.274Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/il-padrino-parte-ii/R_598365_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      },
+      {
+        "id": "paramount",
+        "name": "Paramount+",
+        "monetization": "FLATRATE",
+        "url": "https://www.paramountplus.com/movies/godfather-part-ii/twIUt5S_aWTT9aZwsytwqkIf92Gpr77C?searchReferral="
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD184902_92900017?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794306894876,
@@ -7933,7 +9187,26 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:34:54.876Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/il-padrino/R_598364_HD"
+      },
+      {
+        "id": "paramount",
+        "name": "Paramount+",
+        "monetization": "FLATRATE",
+        "url": "https://www.paramountplus.com/movies/godfather/gUufhVPlJy5i5HLTbS8li1LruEeMH_3x?searchReferral="
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD184741_92900017?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794306881167,
@@ -7999,7 +9272,32 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:31:45.639Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/mission-impossible-the-final-reckoning/R_587930_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      },
+      {
+        "id": "paramount",
+        "name": "Paramount+",
+        "monetization": "FLATRATE",
+        "url": "https://www.paramountplus.com/movies/mission-impossible-the-final-reckoning/OHi6nprQpF7zdUfT8bsck7ZXnK2wlgui?searchReferral="
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD184542_92900017?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794306691148,
@@ -8109,7 +9407,38 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:31:20.247Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "disney",
+        "name": "Disney+",
+        "monetization": "FLATRATE",
+        "url": "https://www.disneyplus.com/browse/entity-ce251951-1503-4eee-8149-621c66e2b8c8"
+      },
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/mission-impossible-fallout/R_625392_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      },
+      {
+        "id": "paramount",
+        "name": "Paramount+",
+        "monetization": "FLATRATE",
+        "url": "https://www.paramountplus.com/movies/mission-impossible-fallout/4_fidVBLydX2A6XccwhB4_zk0JACgvQi?searchReferral="
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD248441_92900010?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794306678595,
@@ -8175,7 +9504,38 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:31:00.523Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/81004276"
+      },
+      {
+        "id": "disney",
+        "name": "Disney+",
+        "monetization": "FLATRATE",
+        "url": "https://www.disneyplus.com/browse/entity-829bb298-e0d3-49cd-af60-25cc5880ce99"
+      },
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/bumblebee/R_619409_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      },
+      {
+        "id": "paramount",
+        "name": "Paramount+",
+        "monetization": "FLATRATE",
+        "url": "https://www.paramountplus.com/movies/bumblebee/eGxjCAUPokgplFRxFdfe3VExSFOhfbQQ?searchReferral="
+      }
+    ]
   },
   {
     "id": 1794306592804,
@@ -8219,7 +9579,44 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:29:48.421Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/80164399"
+      },
+      {
+        "id": "disney",
+        "name": "Disney+",
+        "monetization": "FLATRATE",
+        "url": "https://www.disneyplus.com/browse/entity-620017a9-1ffc-4a34-87ec-17e105d42f3e"
+      },
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/transformers-lultimo-cavaliere/R_619412_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      },
+      {
+        "id": "paramount",
+        "name": "Paramount+",
+        "monetization": "FLATRATE",
+        "url": "https://www.paramountplus.com/movies/transformers-the-last-knight/4NyB2svqP8FkSMf9pgHleYjEqM_48Sjn?searchReferral="
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD249282_92900010?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794306586829,
@@ -8263,7 +9660,44 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:29:43.835Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/70103763"
+      },
+      {
+        "id": "disney",
+        "name": "Disney+",
+        "monetization": "FLATRATE",
+        "url": "https://www.disneyplus.com/browse/entity-2a6b5898-b728-4eac-b113-edf92479794d"
+      },
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/transformers-la-vendetta-del-caduto/R_619411_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      },
+      {
+        "id": "paramount",
+        "name": "Paramount+",
+        "monetization": "FLATRATE",
+        "url": "https://www.paramountplus.com/movies/transformers-revenge-of-the-fallen/dLBg_gjrh_F27Jqkx1IGoCZXhO7FBT9t?searchReferral="
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD184703_92900017?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794306582296,
@@ -8393,7 +9827,14 @@
     "watched_episodes_count": 41,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:28:54.290Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/80192098"
+      }
+    ]
   },
   {
     "id": 1794306512425,
@@ -8503,7 +9944,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:26:31.028Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.faa9f703-2ead-4611-a264-7da217daf413"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD68559_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794306376703,
@@ -8679,7 +10133,26 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:24:44.356Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/il-grande-gatsby/R_200541_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      },
+      {
+        "id": "hbo",
+        "name": "HBO / Max",
+        "monetization": "FLATRATE",
+        "url": "https://www.hbomax.com/it/en/movies/great-gatsby/34d5f6e3-5a22-4663-bcdd-6274b11e5d55"
+      }
+    ]
   },
   {
     "id": 1794306269181,
@@ -8811,7 +10284,32 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:23:46.522Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.64a9f694-ac15-f72f-7968-e829a9132ad5"
+      },
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/the-equalizer-il-vendicatore/R_635599_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD159590_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794306212531,
@@ -8833,7 +10331,26 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:23:32.531Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/70232180"
+      },
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/quasi-amici/R_593323_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      }
+    ]
   },
   {
     "id": 1794306201560,
@@ -8899,7 +10416,32 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:22:51.486Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5aabfb66-71c8-cbd4-234e-ac2c59179ae5"
+      },
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/inferno/R_604611_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD88422_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794306158583,
@@ -8921,7 +10463,14 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:22:38.583Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/70060016"
+      }
+    ]
   },
   {
     "id": 1794306129904,
@@ -8943,7 +10492,26 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:22:09.904Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9ea9f6fa-08d0-025a-b1a2-09e7189870b6"
+      },
+      {
+        "id": "disney",
+        "name": "Disney+",
+        "monetization": "FLATRATE",
+        "url": "https://www.disneyplus.com/browse/entity-3065d1b7-201d-41f1-a302-86e4b12d822c"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD259519_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794306125986,
@@ -8965,7 +10533,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:22:05.986Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "disney",
+        "name": "Disney+",
+        "monetization": "FLATRATE",
+        "url": "https://www.disneyplus.com/browse/entity-6b59eb41-8660-4d93-bc42-9521bebb47a3"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD89976_92900010?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794306124238,
@@ -9185,7 +10766,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:18:00.975Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "disney",
+        "name": "Disney+",
+        "monetization": "FLATRATE",
+        "url": "https://www.disneyplus.com/browse/entity-e0a9fee4-2959-4077-ad8c-8fab4fd6e4d1"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD91792_92900010?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794305879716,
@@ -9207,7 +10801,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:17:59.716Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "disney",
+        "name": "Disney+",
+        "monetization": "FLATRATE",
+        "url": "https://www.disneyplus.com/browse/entity-eb1e2c5f-69bf-4240-a61f-7ffc4e0311b3"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD91868_92900010?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794305875644,
@@ -9229,7 +10836,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:17:55.644Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "disney",
+        "name": "Disney+",
+        "monetization": "FLATRATE",
+        "url": "https://www.disneyplus.com/browse/entity-4c622e6e-6237-44e7-9aaf-db94de0edc3b"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD225101_92900010?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794305874105,
@@ -9493,7 +11113,20 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:07:55.479Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "disney",
+        "name": "Disney+",
+        "monetization": "FLATRATE",
+        "url": "https://www.disneyplus.com/browse/entity-bd9d3f07-aefe-4e45-b421-ad2a745c3bb0"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD91536_92900010?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 1794305264858,
@@ -9675,7 +11308,14 @@
     "watched_episodes_count": 40,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:05:35.331Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/80059465"
+      }
+    ]
   },
   {
     "id": 1794305116541,
@@ -9990,7 +11630,14 @@
     "watched_episodes_count": 133,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:04:13.469Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.20a9f6de-4145-04df-c129-632bf66050df"
+      }
+    ]
   },
   {
     "id": 1794304991060,
@@ -10045,7 +11692,14 @@
     "watched_episodes_count": 32,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:03:11.060Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/80200942"
+      }
+    ]
   },
   {
     "id": 1794304981307,
@@ -10075,7 +11729,14 @@
     "watched_episodes_count": 7,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:03:01.307Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/80234304"
+      }
+    ]
   },
   {
     "id": 1794304970148,
@@ -10328,7 +11989,14 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:02:12.479Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/81098822"
+      }
+    ]
   },
   {
     "id": 1794304914377,
@@ -10922,7 +12590,20 @@
     "watched_episodes_count": 279,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:01:35.316Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "hbo",
+        "name": "HBO / Max",
+        "monetization": "FLATRATE",
+        "url": "https://www.hbomax.com/it/en/show/c8ea8e19-cae7-4683-9b62-cdbbed744784/s1/e1-pilot/da61aef2-e4b6-441a-b2aa-91855ca05dad"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD170785_92900018?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app&season=1&episode=1"
+      }
+    ]
   },
   {
     "id": 1794304873436,
@@ -10953,7 +12634,14 @@
     "watched_episodes_count": 8,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:01:13.436Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/81231974"
+      }
+    ]
   },
   {
     "id": 1794304862200,
@@ -11313,7 +13001,32 @@
     "watched_episodes_count": 89,
     "upcoming_airings": [],
     "created_at": "2026-11-10T10:00:29.904Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/70299043"
+      },
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a5a01910-f5bd-435f-8fb8-6b804b1fd39f"
+      },
+      {
+        "id": "crunchyroll",
+        "name": "Crunchyroll",
+        "monetization": "FLATRATE",
+        "url": "https://www.crunchyroll.com/watch/GJWUQ2038"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD10209_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app&season=2&episode=2"
+      }
+    ]
   },
   {
     "id": 1794304793836,
@@ -11660,7 +13373,32 @@
     "watched_episodes_count": 18,
     "upcoming_airings": [],
     "created_at": "2026-11-10T09:57:41.954Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/home/asset/house-of-the-dragon/skyatlantic_4a40d94c28c54c32be9650c35cb4ff45/seasons/2/episodes/un-figlio-per-un-figlio-episode-1/R_189723_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      },
+      {
+        "id": "hbo",
+        "name": "HBO / Max",
+        "monetization": "FLATRATE",
+        "url": "https://www.hbomax.com/it/en/show/d7c77d2b-0ac7-41bf-97ac-cff269a8539c/s1/e1-heirs-of-the-dragon-with-asl/f33de839-2316-402e-991b-2a2729329a7c"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD224306_92900018?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app&season=1&episode=1"
+      }
+    ]
   },
   {
     "id": 1794304650305,
@@ -11687,7 +13425,14 @@
     "watched_episodes_count": 4,
     "upcoming_airings": [],
     "created_at": "2026-11-10T09:57:30.305Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/81756069"
+      }
+    ]
   },
   {
     "id": 1794304640429,
@@ -11820,7 +13565,20 @@
     "watched_episodes_count": 37,
     "upcoming_airings": [],
     "created_at": "2026-11-10T09:57:12.603Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/70204970"
+      },
+      {
+        "id": "crunchyroll",
+        "name": "Crunchyroll",
+        "monetization": "FLATRATE",
+        "url": "https://www.crunchyroll.com/watch/GK9UGNNXX"
+      }
+    ]
   },
   {
     "id": 1794304618713,
@@ -12006,7 +13764,32 @@
     "watched_episodes_count": 44,
     "upcoming_airings": [],
     "created_at": "2026-11-10T09:56:05.997Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/70195800"
+      },
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7d2e5894-60d0-4d7b-9c16-5f26721a4a77"
+      },
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/home/asset/suits/skyserie_6043c48b746149c082dd42e2d17698db/seasons/1/episodes/pilota-episode-1/R_193522_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      }
+    ]
   },
   {
     "id": 1794304556868,
@@ -12200,7 +13983,26 @@
     "watched_episodes_count": 36,
     "upcoming_airings": [],
     "created_at": "2026-11-10T09:55:19.823Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/80002479"
+      },
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.68b5f244-e4fb-dc6b-b123-0583f2936eea"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD10147_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app&season=1&episode=1"
+      }
+    ]
   },
   {
     "id": 1794304510452,
@@ -12245,7 +14047,14 @@
     "watched_episodes_count": 22,
     "upcoming_airings": [],
     "created_at": "2026-11-10T09:55:10.452Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/81040344"
+      }
+    ]
   },
   {
     "id": 1794304500013,
@@ -12290,7 +14099,20 @@
     "watched_episodes_count": 22,
     "upcoming_airings": [],
     "created_at": "2026-11-10T09:55:00.013Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/home/asset/romanzo-criminale/skyatlantic_0db42480914546cab876a74f20d70889/seasons/1/episodes/ep.-1-episode-1/R_92623_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      }
+    ]
   },
   {
     "id": 1794304481743,
@@ -12471,7 +14293,14 @@
     "watched_episodes_count": 32,
     "upcoming_airings": [],
     "created_at": "2026-11-10T09:54:12.667Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/70264888"
+      }
+    ]
   },
   {
     "id": 1794304438488,
@@ -12654,7 +14483,14 @@
     "watched_episodes_count": 8,
     "upcoming_airings": [],
     "created_at": "2026-11-10T09:52:08.486Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/81738479"
+      }
+    ]
   },
   {
     "id": 1794262617402,
@@ -12761,7 +14597,32 @@
     "rating": 0,
     "notes": "",
     "created_at": "2026-11-02T15:33:00.215193",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/81073022"
+      },
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c7877802-91fd-4c65-831c-a33a244e364c"
+      },
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/fast-and-furious-hobbs-and-shaw/R_570220_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      }
+    ]
   },
   {
     "id": 52,
@@ -12780,7 +14641,38 @@
     "rating": 0,
     "notes": "",
     "created_at": "2026-11-02T15:25:13.513633",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/70103761"
+      },
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.30a9f77c-9560-a23f-07c4-832bb48165e3"
+      },
+      {
+        "id": "now",
+        "name": "NOW",
+        "monetization": "FLATRATE",
+        "url": "https://www.nowtv.it/watch/asset/fast-and-furious-solo-parti-originali/R_570215_HD"
+      },
+      {
+        "id": "sky",
+        "name": "Sky Go",
+        "monetization": "FLATRATE",
+        "url": "https://skygo.sky.it/"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD231186_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 51,
@@ -12818,7 +14710,20 @@
     "rating": 0,
     "notes": "",
     "created_at": "2026-10-31T21:01:53.307405",
-    "streaming_providers": [],
+    "streaming_providers": [
+      {
+        "id": "hbo",
+        "name": "HBO / Max",
+        "monetization": "FLATRATE",
+        "url": "https://www.hbomax.com/it/en/show/4f6b4985-2dc9-4ab6-ac79-d60f0860b0ac/s1/e1-winter-is-coming/83eca32a-12d2-4e05-8245-e17855c9e390"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD170623_92900018?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app&season=1&episode=1"
+      }
+    ],
     "watched_episodes": [
       "S1E1",
       "S1E2",
@@ -12932,7 +14837,26 @@
     "rating": 0,
     "notes": "",
     "created_at": "2026-10-31T19:33:29.197Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.98c1b69a-4e7d-47cd-a79c-bf9dd59f5410"
+      },
+      {
+        "id": "hbo",
+        "name": "HBO / Max",
+        "monetization": "FLATRATE",
+        "url": "https://www.hbomax.com/it/en/movie/73553a76-1658-45f6-9e26-1b9c4443b0d6"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD46139_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 44,
@@ -12970,7 +14894,26 @@
     "rating": 0,
     "notes": "",
     "created_at": "2026-10-31T19:33:29.198Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e629f1db-f32d-4e2c-b7dd-bf440af2802b"
+      },
+      {
+        "id": "hbo",
+        "name": "HBO / Max",
+        "monetization": "FLATRATE",
+        "url": "https://www.hbomax.com/it/en/movie/cba1d85a-5ef4-4ba3-b537-1d24554fe85c"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD62541_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 42,
@@ -12989,7 +14932,26 @@
     "rating": 0,
     "notes": "",
     "created_at": "2026-10-31T19:33:29.199Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.86c06623-8b49-43e1-81d1-c0337e467f51"
+      },
+      {
+        "id": "hbo",
+        "name": "HBO / Max",
+        "monetization": "FLATRATE",
+        "url": "https://www.hbomax.com/it/en/movie/2c394a2d-7d1d-481d-a420-76ee1bee01a7"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD46124_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 41,
@@ -13008,7 +14970,26 @@
     "rating": 0,
     "notes": "",
     "created_at": "2026-10-31T19:33:29.199Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.534a160f-f33c-43c3-81a7-14925fb031bb"
+      },
+      {
+        "id": "hbo",
+        "name": "HBO / Max",
+        "monetization": "FLATRATE",
+        "url": "https://www.hbomax.com/it/en/movie/1890c8c5-2f40-4140-a363-064428201826"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD158967_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 40,
@@ -13160,7 +15141,14 @@
     "rating": 0,
     "notes": "",
     "created_at": "2026-10-31T16:33:50.835110",
-    "streaming_providers": [],
+    "streaming_providers": [
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "monetization": "FLATRATE",
+        "url": "https://www.netflix.com/title/70143836"
+      }
+    ],
     "watched_episodes": [
       "S1E1",
       "S1E2",
@@ -13320,7 +15308,20 @@
     "rating": 0,
     "notes": "",
     "created_at": "2026-10-31T15:58:10.120836",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cc7b5e88-4cf8-42a8-ad13-9b41a80d5436"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD231059_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 27,
@@ -13506,7 +15507,20 @@
     "rating": 0,
     "notes": "",
     "created_at": "2026-10-31T14:43:02.314486",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "disney",
+        "name": "Disney+",
+        "monetization": "FLATRATE",
+        "url": "https://www.disneyplus.com/browse/entity-27f5c1cb-2618-4402-9583-1dcaae0efe1d"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD90224_92900010?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   },
   {
     "id": 20,
@@ -13569,6 +15583,25 @@
     "watched_episodes_count": 0,
     "upcoming_airings": [],
     "created_at": "2026-11-08T18:51:59.815Z",
-    "streaming_providers": []
+    "streaming_providers": [
+      {
+        "id": "prime",
+        "name": "Prime Video",
+        "monetization": "FLATRATE",
+        "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a0a9f68b-222e-8332-81bc-52300b2adbf7"
+      },
+      {
+        "id": "hbo",
+        "name": "HBO / Max",
+        "monetization": "FLATRATE",
+        "url": "https://www.hbomax.com/it/en/movie/25768909-39b8-4cb2-a39f-e059460f7add"
+      },
+      {
+        "id": "timvision",
+        "name": "TIMVISION",
+        "monetization": "FLATRATE",
+        "url": "https://www.timvision.it/h/pSVOD157166_92900012?autoplay=true&utm_source=googleAssistant&utm_medium=app-to-app"
+      }
+    ]
   }
 ]
