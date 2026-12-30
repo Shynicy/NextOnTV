@@ -1,7 +1,7 @@
 {
   "ok": true,
   "start_date": "2026-12-30",
-  "fetched_at": "30/12/2026 03:35 (Ora Italiana)",
+  "fetched_at": "30/12/2026 04:15 (Ora Italiana)",
   "days": [
     "2026-12-30",
     "2026-12-31",
@@ -12,8 +12,8 @@
     "2027-01-05"
   ],
   "channels_count": 64,
-  "total_epg_events": 12477,
-  "movies_count": 1632,
+  "total_epg_events": 12478,
+  "movies_count": 1633,
   "series_count": 5585,
   "library_count": 506,
   "library_synced_from_cloud": false,
